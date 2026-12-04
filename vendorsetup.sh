@@ -19,7 +19,7 @@ fi
 echo -e "\n${CYAN}--- KernelSU Integration ---${NC}"
 echo -e "${GREEN}[+] Integrating KernelSU...${NC}"
 pushd "$KERNEL_DIR" > /dev/null || exit 1
-curl -LSs "https://raw.githubusercontent.com/manipvlator/KernelSU/refs/heads/main/kernel/setup.sh" | bash -s main
+curl -LSs "https://raw.githubusercontent.com/MasMasBertelur/KernelSU/refs/heads/main/kernel/setup.sh" | bash -s main
 popd > /dev/null || exit 1
 
 # NoMount Integration
